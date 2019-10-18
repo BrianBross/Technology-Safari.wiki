@@ -1,26 +1,18 @@
-Notes:
+**Notes:**
+Feedback:
 Home page
 	▪ Need to adjust color scheme
 	▪ No continuity in carousels.  Non-profit should simplify; single framework
 	▪ Need more playful colors and font
-
-No keywords
-Search feature does not work
-No continuity between Zoo, Waterpark, Safari Golf Club
-*create carousel 
-Promotional code doesn't need to be a separate tab under Tickets
-Be able to add events to personal calendar
-
-Work on mobile view first - this is where demographic is likely viewing (young adults w/ children)
-Add ability to scan QR codes and see animals, history, extinction, etc
-
-Questions for Steve at Zoo:
-	- Target demographic
-	- Wifi access
-	- Accessibility standard (WCAG) - w3.org for standards
-	- How is pricing adjusted for discount days (military, senior, Franklin County Day)
-	- How do promo codes work? (Does it offer a discount, or access to hidden offers/etc)
-	- How often are feature animals and spotlight animals updated?
+General:
+* No keywords
+* Search feature does not work
+* No continuity between Zoo, Waterpark, Safari Golf Club websites
+* Create single carousel type 
+* Promotional code doesn't need to be a separate tab under Tickets; just add to Checkout page
+* Include ability to add events to personal calendar
+* Work on mobile view first - this is how target demographic (young adults w/ children) is likely viewing website
+* Add ability to scan QR codes and see animals, history, extinction, etc
 
 PAGES:
 Color scheme for all:
