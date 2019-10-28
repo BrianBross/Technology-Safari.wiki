@@ -18,9 +18,9 @@
 
 5. Items due and to be reviewed at Tuesday 10/29 meeting:
 - Finish Website home page:
-     - Header - Brian
-     - Footer - Diana
-     - Clean up formatting - All
+     - Header - **Brian**
+     - Footer - **Diana**
+     - Clean up formatting - **All**
 - Complete Website Calendar - **Matt**. Plan to plug into Hours and Events pages
 - Start mockups for Mobile app - **Diana** *****Brandon**, can you help with this?
 - Source Hero images for main pages (6-7) - **Daniela**
