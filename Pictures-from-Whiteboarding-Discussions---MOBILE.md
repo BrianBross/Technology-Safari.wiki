@@ -8,6 +8,7 @@ Mobile App Sign In page layout:
 - List Zoo's mission statement (capture from website)
 - Add standard privacy policy and legal statements as required
 
+![](https://github.com/BrianBross/Technology-Safari/blob/dev/Zoo%20Resources/whiteboard/20191027_162616.jpg?raw=true)
 
 ## **MEMBER SIGNED IN - NOT AT PARK**
 
@@ -24,6 +25,7 @@ Member Signed In - Not At Park page layout:
 Menu (hamburger menu that opens to right to cover app page. Opens on click and swiping right):
 - mirror links above, same order
 
+![](https://github.com/BrianBross/Technology-Safari/blob/dev/Zoo%20Resources/whiteboard/20191027_163310.jpg?raw=true)
 
 ## **MEMBER SIGNED IN - AT PARK**
 
@@ -38,3 +40,5 @@ Menu (hamburger menu that opens to right to cover app page. Opens on click and s
 - Link 3 = Events. Display links for 'Your Purchased Events'; 'All Events', and 'Search' (allows user to enter text to search).  'Your Purchased Event' links should display directions upon click
 - Link 4 = Gift Shop. (allows visitors to purchase items in advance and schedule pick up once at the Zoo)
 - Link 5 = Rewards. Display links for 'Current Rewards Points total'; 'Get Points' (ex. games, scavenger hunt, other Augmented Reality activities)
+
+![](https://github.com/BrianBross/Technology-Safari/blob/dev/Zoo%20Resources/whiteboard/20191027_162638.jpg?raw=true)
